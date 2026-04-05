@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conflux IA | Plataforma de IA Conversacional para Engajamento Real</title>
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon_atoms.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+</head>
+<body>
+    <canvas id="webgl-canvas"></canvas>
+
+    <div id="loader">
+        <div class="loader-inner">
+            <img src="logo.png" alt="Conflux IA" class="loader-logo">
+            <div class="loader-bar-track"><div class="loader-bar-fill"></div></div>
+            <span class="loader-text">Carregando experiência...</span>
+        </div>
+    </div>
+
+    <header id="mainHeader">
+        <nav class="navbar">
+            <a href="#" class="logo-link">
+                <span class="logo-text-brand">Conflux <span>IA</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#como-funciona">Como Funciona</a></li>
+                <li><a href="#nichos">Nichos</a></li>
+                <li><a href="#precos">Preços</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <a href="#" id="btnTestarIA" class="btn-cta-nav">
+                <span>Testar nossa IA</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><span></span><span></span><span></span></button>
+        </nav>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#como-funciona">Como Funciona</a></li>
+            <li><a href="#nichos">Nichos</a></li>
+            <li><a href="#precos">Preços</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+        <a href="https://wa.me/5592985663478" target="_blank" class="btn-cta-mobile">Fale com Especialista</a>
+    </div>
+
+    <main id="smooth-content">
+        <section class="hero-section" id="hero">
+            <div class="hero-inner">
+                <div class="hero-tag"><span class="tag-dot"></span><span>Fim da Fila de Espera no Atendimento</span></div>
+                <h1 class="hero-title">
+                    <span class="line"><span class="word">IA Conversacional</span></span>
+                    <span class="line"><span class="word">para um engajamento</span></span>
+                    <span class="line"><span class="word"><em class="highlight">Real e Humano.</em></span></span>
+                </h1>
+                <p class="hero-desc">Substitua o antigo menu "Digite 1" por Agentes Autônomos que escutam, entendem e resolvem o problema do seu cliente em segundos. Operando 24 horas por dia.</p>
+                <div class="hero-actions">
+                    <a href="#precos" class="btn-primary-hero"><span>Ver Planos</span><div class="btn-shine"></div></a>
+                    <a href="#como-funciona" class="btn-ghost-hero"><span>Como Funciona</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></a>
+                </div>
+            </div>
+            
+            <div class="hero-image-container anim-element">
+                <div class="hero-logo-glow"></div>
+                <model-viewer 
+                    src="logo-3d.glb" 
+                    alt="Logo Conflux IA 3D"
+                    auto-rotate 
+                    rotation-per-second="30deg"
+                    camera-controls
+                    disable-zoom
+                    environment-image="neutral"
+                    shadow-intensity="1"
+                    exposure="1.2"
+                    loading="eager"
+                    touch-action="pan-y"
+                    style="width: 100%; height: 100%; z-index: 2; background-color: transparent;">
+                </model-viewer>
+            </div>
+        </section>
+
+        <section class="marquee-section">
+            <div class="marquee-track">
+                <div class="marquee-content">
+                    <span class="marquee-item">Integrações Nativas:</span><span class="marquee-dot">●</span>
+                    <span class="marquee-item">WhatsApp</span><span class="marquee-dot">●</span>
+                    <span class="marquee-item">Stripe</span><span class="marquee-dot">●</span>
+                    <span class="marquee-item">Google Calendar</span><span class="marquee-dot">●</span>
+                    <span class="marquee-item">RD Station</span><span class="marquee-dot">●</span>
+                    <span class="marquee-item">Mercado Pago</span><span class="marquee-dot">●</span>
+                    <span class="marquee-item">HubSpot</span><span class="marquee-dot">●</span>
+                    <span class="marquee-item">WhatsApp</span><span class="marquee-dot">●</span>
+                    <span class="marquee-item">Stripe</span><span class="marquee-dot">●</span>
+                    <span class="marquee-item">Google Calendar</span><span class="marquee-dot">●</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="bento-section" id="como-funciona">
+            <div class="bento-orbs">
+                <div class="bento-orb-1"></div>
+                <div class="bento-orb-2"></div>
+            </div>
+            
+            <div class="bento-container">
+                <div class="bento-header anim-element">
+                    <div class="bento-badge">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.912 5.813a2 2 0 001.275 1.275L21 12l-5.813 1.912a2 2 0 00-1.275 1.275L12 21l-1.912-5.813a2 2 0 00-1.275-1.275L3 12l5.813-1.912a2 2 0 001.275-1.275L12 3z"/></svg>
+                        Implementação Rápida
+                    </div>
+                    <h2 class="bento-title">Crie seu time de vendas 24 horas<br>em apenas 3 passos</h2>
+                    <p class="bento-desc">Sem códigos complicados ou dores de cabeça. Nós fazemos o trabalho pesado para que a sua IA vá para o ar rapidamente e comece a gerar lucro.</p>
+                </div>
+
+                <div class="bento-grid">
+                    <div class="bento-card anim-element">
+                        <div class="flex items-center gap-2 mb-2">
+                            <div class="w-8 h-8 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center">
+                                <span style="color: #3b82f6; font-weight: bold;">1</span>
+                            </div>
+                            <span class="card-label" style="color: rgba(59, 130, 246, 0.7); margin:0;">O Conhecimento</span>
+                        </div>
+                        <h3 class="card-title">Base de Dados</h3>
+                        <p class="card-desc" style="margin-top: 10px;">Você nos envia seus FAQs, catálogos em PDF, preços e regras da empresa. A IA absorve tudo instantaneamente para ter resposta para qualquer dúvida do seu cliente.</p>
+                    </div>
+
+                    <div class="bento-card anim-element">
+                        <div class="flex items-center gap-2 mb-2">
+                            <div class="w-8 h-8 rounded-lg bg-purple-500/10 border border-purple-500/20 flex items-center justify-center">
+                                <span style="color: #a78bfa; font-weight: bold;">2</span>
+                            </div>
+                            <span class="card-label" style="color: rgba(167, 139, 250, 0.7); margin:0;">As Regras</span>
+                        </div>
+                        <h3 class="card-title">Workflows e Guardrails</h3>
+                        <p class="card-desc" style="margin-top: 10px;">Nós definimos os limites de segurança (Guardrails). A sua IA não alucina nem dá descontos indevidos. Ela segue a risca os processos e tom de voz da sua marca.</p>
+                    </div>
+
+                    <div class="bento-card anim-element">
+                        <div class="flex items-center gap-2 mb-2">
+                            <div class="w-8 h-8 rounded-lg bg-green-500/10 border border-green-500/20 flex items-center justify-center">
+                                <span style="color: #4ade80; font-weight: bold;">3</span>
+                            </div>
+                            <span class="card-label" style="color: rgba(74, 222, 128, 0.7); margin:0;">O Lançamento</span>
+                        </div>
+                        <h3 class="card-title">Ação e Monitoramento</h3>
+                        <p class="card-desc" style="margin-top: 10px;">O Agente vai para o ar no seu WhatsApp ou site. Ele atende, qualifica e agenda. Nós monitoramos o desempenho para que as interações melhorem a cada dia.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="niches-section" id="nichos">
+            <div class="section-header anim-element">
+                <span class="section-tag">Casos de Uso</span>
+                <h2 class="section-heading">IA conversacional construída <br><span class="text-gradient">para o seu setor</span></h2>
+            </div>
+            <div class="niches-showcase">
+                <div class="niche-item anim-element">
+                    <div class="niche-visual"><div class="niche-orb niche-orb-1"></div><span class="niche-emoji">🏠</span></div>
+                    <div class="niche-content">
+                        <h3>Imobiliárias e Corretores</h3>
+                        <p>O cliente quer ver a casa às 2h da manhã? A IA pré-qualifica o lead, entende a faixa de renda, o bairro desejado e já agenda a visita direto no calendário do corretor.</p>
+                    </div>
+                </div>
+                <div class="niche-item anim-element">
+                    <div class="niche-visual"><div class="niche-orb niche-orb-2"></div><span class="niche-emoji">🏥</span></div>
+                    <div class="niche-content">
+                        <h3>Saúde e Clínicas</h3>
+                        <p>Acabe com as faltas esquecidas. A IA automatiza interações com pacientes, marca consultas, entende regras de convênios médicos e realiza a triagem inicial 24 horas por dia.</p>
+                    </div>
+                </div>
+                <div class="niche-item anim-element">
+                    <div class="niche-visual"><div class="niche-orb niche-orb-3"></div><span class="niche-emoji">🛒</span></div>
+                    <div class="niche-content">
+                        <h3>Varejo e E-commerce</h3>
+                        <p>Aumente a conversão recuperando carrinhos abandonados. O Agente tira dúvidas sobre produtos, gera links de pagamento e informa sobre o rastreamento do frete.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="comparison-section anim-element">
+            <div class="section-header">
+                <span class="section-tag">O Novo Paradigma</span>
+                <h2 class="section-heading">Chatbots Baseados em Regras vs <br><span class="text-gradient">Automação Omnichannel</span></h2>
+            </div>
+            <div class="comparison-grid">
+                <div class="comp-card old">
+                    <div class="comp-card-header"><span class="comp-badge old-badge">O "Antes" da IA</span></div>
+                    <ul class="comp-list">
+                        <li><span class="x-icon">✕</span> "Digite 1 para suporte". Menus rígidos e irritantes.</li>
+                        <li><span class="x-icon">✕</span> Chatbots engessados que travam se a pergunta sair do roteiro.</li>
+                        <li><span class="x-icon">✕</span> O cliente precisa repetir os dados se mudar do site para o WhatsApp.</li>
+                        <li><span class="x-icon">✕</span> Escalar as vendas significa aumentar a folha de pagamento.</li>
+                    </ul>
+                </div>
+                <div class="comp-vs">VS</div>
+                <div class="comp-card new">
+                    <div class="comp-card-header"><span class="comp-badge new-badge">Conflux Conversacional</span></div>
+                    <ul class="comp-list">
+                        <li><span class="check-icon">✓</span> Clientes falam naturalmente (áudio ou texto) e são entendidos.</li>
+                        <li><span class="check-icon">✓</span> A IA se adapta a mudanças de assunto, sem perder a simpatia.</li>
+                        <li><span class="check-icon">✓</span> Continuidade perfeita. Um único contexto, seja no chat, web ou Whats.</li>
+                        <li><span class="check-icon">✓</span> Escala instantaneamente para milhares de clientes sem contratar ninguém.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="pricing-section" id="precos">
+            <div class="section-header anim-element">
+                <span class="section-tag">Investimento</span>
+                <h2 class="section-heading">Preços acessíveis para escalar <br><span class="text-gradient">negócios reais</span></h2>
+                <p class="section-desc">Uma fração do custo de um único funcionário. Os valores de consumo das plataformas parceiras (WhatsApp/OpenAI) não estão inclusos na mensalidade.</p>
+            </div>
+            <div class="pricing-grid">
+                
+                <div class="price-card anim-element">
+                    <div class="price-card-inner">
+                        <h3>Plano Starter</h3>
+                        <div class="price-tag"><span class="currency">R$</span><span class="amount">299</span><span class="period">/mês</span></div>
+                        <p class="setup">Setup (Implementação): R$ 899</p>
+                        <ul>
+                            <li>1 Agente Conversacional treinado</li>
+                            <li>Respostas baseadas nos seus PDFs/FAQs</li>
+                            <li>Captura de Nome e Telefone do cliente</li>
+                            <li>Roteamento seguro para humano</li>
+                            <li>Hospedagem e manutenção dos fluxos</li>
+                        </ul>
+                        <a href="https://wa.me/5592985663478?text=Olá! Gostaria de saber mais sobre o Plano Starter da Conflux IA para o meu negócio." target="_blank" class="price-btn">Quero começar</a>
+                    </div>
+                </div>
+
+                <div class="price-card featured anim-element">
+                    <div class="featured-label">A Escolha Inteligente</div>
+                    <div class="price-card-inner">
+                        <h3>Plano Pro (Automação)</h3>
+                        <div class="price-tag"><span class="currency">R$</span><span class="amount">599</span><span class="period">/mês</span></div>
+                        <p class="setup">Setup (Implementação): R$ 1.499</p>
+                        <ul>
+                            <li>Agente IA com compreensão avançada</li>
+                            <li>Integração direta com Google Calendar</li>
+                            <li>Integração com Google Sheets/Docs</li>
+                            <li>Qualificação profunda de Leads</li>
+                            <li>Envio de Links de Pagamento</li>
+                        </ul>
+                        <a href="https://wa.me/5592985663478?text=Olá! Tenho interesse no Plano PRO. Gostaria de entender como a automação avançada pode ajudar a escalar minha empresa." target="_blank" class="price-btn featured-btn">Quero automatizar (PRO)</a>
+                    </div>
+                </div>
+
+                <div class="price-card anim-element">
+                    <div class="price-card-inner">
+                        <h3>Projeto Sob Medida</h3>
+                        <div class="price-tag">
+                            <span class="amount custom" style="font-size: 2rem; line-height: 1.1; margin-top: 8px;">Orçamento Flexível</span>
+                        </div>
+                        <p class="setup">Desenhado exclusivamente para o momento do seu negócio.</p>
+                        <ul>
+                            <li>Diagnóstico completo dos gargalos atuais</li>
+                            <li>Automações desenhadas para a sua necessidade</li>
+                            <li>Integração com os sistemas que você já utiliza</li>
+                            <li>Proposta financeira ajustada ao seu orçamento</li>
+                            <li>Acompanhamento estratégico direto com o fundador</li>
+                        </ul>
+                        <a href="https://wa.me/5592985663478?text=Olá! Gostaria de agendar um diagnóstico gratuito para desenharmos um projeto sob medida para o meu negócio." target="_blank" class="price-btn">Agendar Diagnóstico Gratuito</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="faq-section anim-element">
+            <div class="section-header">
+                <span class="section-tag">Dúvidas Comuns</span>
+                <h2 class="section-heading">Tudo sobre nossa <span class="text-gradient">Tecnologia</span></h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-q"><span>E se a IA inventar uma informação ou der descontos?</span><div class="faq-toggle"><span></span><span></span></div></div>
+                    <div class="faq-a"><p>Isso não acontece. Nós implementamos "Guardrails" (Limites de Segurança) restritos. A IA é treinada exclusivamente com os dados que você envia e bloqueada para não opinar ou criar regras fora do roteiro aprovado pela sua empresa.</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q"><span>Preciso saber programar para ter a Conflux IA?</span><div class="faq-toggle"><span></span><span></span></div></div>
+                    <div class="faq-a"><p>De jeito nenhum. Nós atuamos como a sua "equipe de engenheiros de plantão". Nós construímos o cérebro, fazemos as integrações e entregamos a solução funcionando direto no seu WhatsApp ou site.</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q"><span>Os custos de consumo do WhatsApp já estão inclusos?</span><div class="faq-toggle"><span></span><span></span></div></div>
+                    <div class="faq-a"><p>Não. Para garantirmos um serviço transparente, a mensalidade da Conflux cobre a inteligência e manutenção da estrutura. O consumo variável das conversas da API oficial do WhatsApp e o gasto com as respostas da inteligência artificial são faturados diretamente nos sistemas fornecedores pelo seu cartão, com custo de poucos centavos por interação.</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q"><span>Vocês conectam a IA ao meu calendário ou planilha?</span><div class="faq-toggle"><span></span><span></span></div></div>
+                    <div class="faq-a"><p>Sim! Especialmente no Plano Pro, nós integramos o seu Agente ao Google Calendar, Sheets e outros CRMs simples. O cliente pede um horário, a IA checa se você está livre e já deixa a reunião marcada.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <footer id="contato" class="footer-section">
+            <div class="footer-cta anim-element">
+                <div class="footer-cta-bg"></div>
+                <div class="footer-cta-inner">
+                    <div class="security-pill"><span>🔒</span> Arquitetura Segura e Agnóstica</div>
+                    <h2>Substitua o atrito por <span class="text-gradient">conversão.</span></h2>
+                    <p>Fale com um especialista hoje mesmo e descubra o ROI (Retorno sobre Investimento) que uma operação contínua 24 horas pode trazer para o seu caixa.</p>
+                    <a href="https://wa.me/5592985663478" target="_blank" class="btn-primary-hero footer-btn">
+                        <span>Falar com nosso time</span><div class="btn-shine"></div>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-logo"><img src="logo.png" alt="Conflux IA" class="footer-logo-img"><span>Conflux <span>IA</span></span></div>
+                <div class="footer-links">
+                    <a href="https://wa.me/5592985663478" target="_blank">📱 (92) 98566-3478</a>
+                    <a href="mailto:vanguard1001001@gmail.com">✉️ vanguard1001001@gmail.com</a>
+                    <a href="https://instagram.com/conflux.ia" target="_blank">📸 @conflux.ia</a>
+                </div>
+                <div class="footer-copy"><p>&copy; <span id="anoAtual"></span> Conflux IA. Todos os direitos reservados.</p></div>
+            </div>
+        </footer>
+        
+        <div id="logoLightbox" class="logo-lightbox">
+            <span class="close-lightbox">✕</span>
+            <img src="logo.png" alt="Conflux IA Logo Ampliada" class="lightbox-img">
+        </div>
+    </main>
+
+    <div class="chat-widget">
+        <div id="chatWindow" class="chat-window">
+            <div class="chat-header">
+                <div><h4>Conflux IA Agent</h4><span class="status">● Online 24 horas</span></div>
+                <span id="closeChat" class="close-chat">✕</span>
+            </div>
+            <div class="chat-body">
+                <div class="message bot">
+                    Olá! Eu sou a Inteligência Artificial da <strong>Conflux</strong>. 🤖 <br><br>
+                    Me faça uma pergunta sobre nossos planos e integrações! 👇
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <textarea placeholder="Digite sua mensagem aqui..." rows="1"></textarea>
+                <button class="chat-send-btn"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="white" width="18" height="18"><path d="M3.79 1.13c-.63-.26-1.32.17-1.32.85v7.65c0 .48.33.91.8 1.01L12.4 12l-9.13 1.36c-.47.1-.8.53-.8 1.01v7.65c0 .68.69 1.11 1.32.85l18.5-7.65c.67-.28.67-1.22 0-1.5L3.79 1.13z"/></svg></button>
+            </div>
+        </div>
+        <div id="chatButton" class="chat-button">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="white" width="28" height="28"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12z"/></svg>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
